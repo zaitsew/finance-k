@@ -107,18 +107,15 @@ Belarus's 1992 one-rouble note had a hare on it, and people called the whole cur
 
 </details>
 
-<details>
-<summary>❄</summary>
 
-```text
-24 Dec, 19:24 · month-end cash
+<details><summary>❄</summary>
+
+<img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 19:24 · month-end cash
   chocolate coins, gold     24
   rate                      no source
   valued at                 0.00
   25 Dec                    3 left
-```
-
-The drop of 21 is booked under flows. It was not the market.
+The drop of 21 is booked under flows. It was not the market.">
 
 </details>
 
