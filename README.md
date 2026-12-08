@@ -96,17 +96,6 @@ Both variables are optional; see `.env.example`.
 
 See `LICENSE`.
 
-<details>
-<summary>¤</summary>
-
-```math
-1\ \text{BYB}_{1992} \;=\; 10^{-3}\ \text{BYR}_{2000} \;=\; 10^{-7}\ \text{BYN}_{2016}
-```
-
-Belarus's 1992 one-rouble note had a hare on it, and people called the whole currency *hares*. Two redenominations later, a hare is worth a ten-millionth of a rouble. Finance K would list it under dormant and put the whole change down to FX.
-
-</details>
-
 
 <details><summary>❄</summary>
 
