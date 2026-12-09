@@ -96,8 +96,7 @@ Both variables are optional; see `.env.example`.
 
 See `LICENSE`.
 
-
-<details><summary>❄</summary>
+<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 19:24 · month-end cash
   chocolate coins, gold     24
@@ -105,9 +104,5 @@ See `LICENSE`.
   valued at                 0.00
   25 Dec                    3 left
 The drop of 21 is booked under flows. It was not the market.">
-
-</details>
-
-<sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
 <!-- teyla:reviewed 2026-11-13 -->
