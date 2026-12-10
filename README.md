@@ -98,6 +98,10 @@ See `LICENSE`.
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 19:24 · month-end cash
   chocolate coins, gold     24
   rate                      no source
